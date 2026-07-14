@@ -1,0 +1,221 @@
+.contenedor {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.titulo {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.infoProducto {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.imagen {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.detalles h4 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.detalles p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.precioSubtotal {
+  font-weight: bold;
+  color: #ff6b81;
+  font-size: 1.1rem;
+}
+
+.btnEliminar {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.resumen {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid #eee;
+  text-align: right;
+}
+
+.total {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.btnComprar {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btnVaciar {
+  background: #95a5a6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+
+.carritoVacio {
+  text-align: center;
+  color: #777;
+  font-size: 1.2rem;
+  padding: 3rem;
+}
+
+/* --- NUEVO DISEÑO: SELECTOR DE CANTIDAD (TIPO PÍLDORA) --- */
+.precioUnitario {
+  color: #888;
+  font-size: 0.95rem;
+  margin: 0.3rem 0 0.8rem 0;
+}
+
+.selectorCantidad {
+  display: inline-flex;
+  align-items: center;
+  background-color: #fff9f9;
+  border: 1px solid #ffe4e8;
+  border-radius: 25px;
+  padding: 0.2rem 0.5rem;
+}
+
+.btnCantidad {
+  background: transparent;
+  border: none;
+  color: #ff6b81;
+  font-size: 1.3rem;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.btnCantidad:hover {
+  background-color: #ffe4e8;
+}
+
+.textoCantidad {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #333;
+  min-width: 30px;
+  text-align: center;
+}
+
+/* --- ESTILOS DEL CUPÓN --- */
+.seccionCupon {
+  background-color: #fff9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  border: 1px dashed #ffb8c6;
+}
+
+.tituloCupon {
+  margin: 0 0 10px 0;
+  font-weight: bold;
+  color: #555;
+}
+
+.cajaCupon {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.inputCupon {
+  padding: 10px;
+  border: 2px solid #ffe4e8;
+  border-radius: 6px;
+  outline: none;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.btnAplicar {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btnAplicar:hover {
+  background-color: #ff6b81;
+}
+
+.mensajeExito {
+  color: #2ecc71;
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.mensajeError {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}

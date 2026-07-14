@@ -1,0 +1,125 @@
+/* --- CONTENEDOR PRINCIPAL DE LA TARJETA --- */
+.tarjeta {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+  height: 100%;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+/* --- LA MAGIA DE LAS IMÁGENES (MUESTRA EL 100% COMPLETO) --- */
+.tarjetaImagen {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* Mantiene la proporción elástica */
+  
+  object-fit: contain; /* ¡Aquí está el cambio! Muestra la foto 100% entera sin recortes */
+  object-position: center; /* La centra perfectamente en el recuadro */
+  
+  background-color: #fff9f9; /* Fondo dulce muy sutil para rellenar estéticamente si la foto es más angosta */
+  padding: 8px; /* Un pequeño margen para que la foto no pegue contra los bordes de la tarjeta */
+  box-sizing: border-box; /* Evita que el padding deforme el tamaño de la tarjeta */
+  border-bottom: 2px solid #fff0f3;
+}
+
+/* --- ÁREA DE TEXTO Y BOTONES --- */
+.tarjetaInfo {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.tarjetaInfo h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.precio {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ff6b81;
+  margin: 0;
+}
+
+/* --- BOTONES DE LA TARJETA --- */
+.accionesTarjeta {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.btnMitad {
+  flex: 1;
+  padding: 8px 0;
+}
+
+.btnDetalle {
+  background-color: white;
+  color: #ff6b81;
+  border: 2px solid #ffccd5;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btnDetalle:hover {
+  background-color: #fff0f3;
+}
+
+.activo {
+  background-color: #ffccd5;
+}
+
+/* --- CAJA DE DETALLES Y TEXTO --- */
+.cajaDetalle {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #fff9f9;
+  border-radius: 6px;
+  border-left: 4px solid #ff6b81;
+  text-align: left;
+  animation: aparecer 0.3s ease-in-out;
+}
+
+.textoDetalle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.categoriaDetalle {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #ff9f43;
+  font-weight: bold;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- ESTADO DE ÉXITO AL AGREGAR --- */
+.btnAgregado {
+  background-color: #2ecc71 !important;
+  color: white !important;
+  border-color: #2ecc71 !important;
+  transform: scale(0.95);
+}

@@ -1,0 +1,164 @@
+.contenedor {
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  color: #333;
+}
+
+.encabezado {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.subtitulo {
+  color: #ff9f43;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.tituloPrincipal {
+  color: #ff6b81;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.textoEncabezado {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Grilla para las 4 tarjetas superiores */
+.grillaTarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.tarjetaInfo {
+  background-color: white;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(255, 107, 129, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.tarjetaInfo:hover {
+  transform: translateY(-5px);
+}
+
+.iconoTarjeta {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.tituloTarjeta {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.textoTarjeta {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Contenedor del Mapa */
+.mapaContenedor {
+  width: 100%;
+  height: 350px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 3rem;
+  border: 3px solid #fff9f9;
+}
+
+/* Sección del Formulario */
+.formularioContenedor {
+  background-color: #fff9f9;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(255, 107, 129, 0.05);
+  border: 1px solid #ffe4e8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tituloFormulario {
+  color: #ff6b81;
+  margin-bottom: 2rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.grupoInputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* En celulares, que los inputs ocupen 1 sola columna */
+@media (max-width: 600px) {
+  .grupoInputs {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inputControl, .textareaControl {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ffccd5;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.inputControl:focus, .textareaControl:focus {
+  border-color: #ff6b81;
+  box-shadow: 0 0 0 2px rgba(255, 107, 129, 0.2);
+}
+
+.textareaControl {
+  min-height: 150px;
+  resize: vertical;
+  margin-bottom: 1.5rem;
+}
+
+.btnEnviar {
+  background: linear-gradient(to right, #ff6b81, #ff9f43);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(255, 107, 129, 0.3);
+  transition: transform 0.2s;
+}
+
+.btnEnviar:hover {
+  transform: scale(1.05);
+}

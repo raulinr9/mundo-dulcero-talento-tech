@@ -1,0 +1,126 @@
+/* --- CONTENEDOR PRINCIPAL --- */
+.navContainer {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0.5rem 2rem;
+  border-bottom: 4px solid #ff8ea1;
+  position: relative; 
+  
+  /* --- TU IMAGEN DE FONDO REAL --- */
+  background-image: url('../../../assets/fondo.jpg'); /* Actualizado a fondo.jpg */
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+}
+
+/* --- SECCIÓN IZQUIERDA --- */
+.leftSection {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: flex-start;
+}
+
+/* --- ENLACES DE NAVEGACIÓN (AHORA CON ESTILO BOTÓN PÍLDORA) --- */
+.navLink {
+  background: linear-gradient(to right, #ff6b81, #ff9f43);
+  color: white !important; 
+  padding: 8px 20px;
+  border-radius: 50px; 
+  font-weight: bold;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 10px rgba(255, 107, 129, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navLink:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(255, 107, 129, 0.4);
+  color: white;
+}
+
+/* --- SECCIÓN CENTRAL (IMAGEN) --- */
+.centerSection {
+  display: flex;
+  justify-content: center;
+}
+
+/* --- SECCIÓN CENTRAL (IMAGEN ESTILO PÍLDORA) --- */
+.logoImagen {
+  height: 60px; /* Tamaño de la imagen */
+  padding: 8px 25px; /* Relleno interno para crear la "cajita" alrededor del logo */
+  background-color: #fff9f9; /* Fondo crema/rosado súper suave */
+  border: 2px solid #ffe4e8; /* Un borde rosadito casi imperceptible */
+  border-radius: 40px; /* Esto hace que los bordes sean curvos como una pastilla */
+  box-shadow: 0 8px 15px rgba(255, 107, 129, 0.15); /* La sombra suavecita hacia abajo */
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  object-fit: contain;
+}
+
+/* El efecto al pasar el mouse (Fusionado y optimizado) */
+.logoImagen:hover {
+  transform: scale(1.05); /* Crece un poquito */
+  box-shadow: 0 12px 20px rgba(255, 107, 129, 0.25); /* La sombra se hace más intensa */
+  filter: drop-shadow(0 4px 6px rgba(255, 107, 129, 0.4)); /* Sombra difuminada */
+}
+
+/* --- SECCIÓN DERECHA --- */
+.rightSection {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+/* Botones redondeados para la derecha */
+.navButton {
+  background: linear-gradient(to right, #ff6b81, #ff9f43);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(255, 107, 129, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 107, 129, 0.5);
+}
+
+/* --- RESPONSIVE: CELULARES Y TABLETS --- */
+@media (max-width: 768px) {
+  .navContainer {
+    flex-direction: column; /* Apila los elementos de arriba hacia abajo */
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .leftSection {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite que los textos bajen de línea si no caben */
+    gap: 10px; /* Reducido a 10px para que los botones tengan un respiro perfecto */
+  }
+
+  .centerSection .logoImagen {
+    width: 140px; /* Achicamos un poquito el logo para ahorrar espacio */
+  }
+
+  .rightSection {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}

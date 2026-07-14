@@ -1,0 +1,195 @@
+.contenedor {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  color: #333;
+}
+
+.encabezado {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.tituloPrincipal {
+  color: #ff6b81;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.subtituloPrincipal {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.tarjetasContenedor {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tarjeta {
+  flex: 1 1 300px;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(255, 107, 129, 0.1);
+}
+
+.tarjetaTitulo {
+  color: #ff9f43;
+  margin-bottom: 1rem;
+}
+
+.tarjetaTexto {
+  line-height: 1.6;
+  color: #555;
+}
+
+.seccionRedes {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.tituloRedes {
+  color: #ff6b81;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.tarjetasRedesContenedor {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tarjetaRed {
+  flex: 1 1 280px;
+  max-width: 350px;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tarjetaWhatsApp {
+  border-top: 5px solid #25D366;
+}
+
+.tarjetaInstagram {
+  border-top: 5px solid #dc2743;
+}
+
+.iconoRed {
+  font-size: 3rem;
+}
+
+.tituloWhatsApp {
+  font-size: 1.3rem;
+  margin: 0;
+  color: #128C7E;
+}
+
+.tituloInstagram {
+  font-size: 1.3rem;
+  margin: 0;
+  color: #bc1888;
+}
+
+.textoRed {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0;
+}
+
+.btnRed {
+  width: 100%;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 50px;
+  margin-top: auto;
+  display: block;
+  transition: transform 0.2s;
+}
+
+/* El efecto hover ahora vive directamente en el CSS de forma nativa */
+.btnRed:hover {
+  transform: scale(1.03);
+}
+
+.btnWhatsApp {
+  background: linear-gradient(to right, #25D366, #128C7E);
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+}
+
+.btnInstagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  box-shadow: 0 4px 10px rgba(220, 39, 67, 0.3);
+}
+
+.seccionValores {
+  margin-top: 4rem;
+  text-align: center;
+  background: #fff9f9;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 2px solid #ffe4e8;
+}
+
+.tituloValores {
+  color: #ff6b81;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.valoresContenedor {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.valorItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.valorIcono {
+  font-size: 2rem;
+}
+
+.valorTitulo {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.valorTexto {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* --- IMAGEN SUPERIOR DEL PASTEL --- */
+.imagenTop {
+  width: 150px; /* Tamaño perfecto para que no quite protagonismo al texto */
+  height: auto;
+  margin-bottom: 1rem;
+  animation: flotar 3s ease-in-out infinite; /* Efecto flotante */
+}
+
+/* Animación para que el pastel flote suavemente hacia arriba y abajo */
+@keyframes flotar {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
